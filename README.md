@@ -1,59 +1,40 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# ☕ Cafeteria API & Meus Planos System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Uma solução full-stack integrada que une o gerenciamento ágil de pedidos de uma cafeteria a um sistema robusto de organização de tarefas diárias e categorias. Desenvolvido com foco em alta performance, desacoplamento de código e arquitetura limpa.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🚀 Sobre o Projeto
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Este ecossistema foi projetado para resolver duas frentes essenciais de gerenciamento operacional e pessoal:
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+1. **Cafeteria API (`cafeteria-api`)**: Backend escalável responsável por centralizar, processar e estruturar o fluxo de pedidos de clientes em tempo real. Desenvolvido aplicando conceitos rigorosos de Programação Orientada a Objetos (POO) em PHP, garantindo persistência segura e consistência de dados via MySQL.
+2. **Task & Category Manager (`meus-planos-api`)**: Uma API dedicada ao planejamento e produtividade, permitindo a criação de itens acoplados a categorias dinâmicas, facilitando a organização visual e a priorização de entregas.
 
-## Learning Laravel
+O ecossistema preza pela separação de responsabilidades (Single Responsibility Principle) e foi estruturado para expor endpoints RESTful limpos, consumidos por interfaces assíncronas via JavaScript (`fetch` API), proporcionando uma experiência de usuário fluida, reativa e sem gargalos de recarregamento.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🛠️ Tecnologias Utilizadas
 
-## Laravel Sponsors
+- **Backend:** PHP 8.x (Arquitetura Orientada a Objetos)
+- **Banco de Dados:** MySQL / MariaDB (Estrutura Relacional)[cite: 1]
+- **Frontend:** HTML5, CSS3 (Design Responsivo & UI Moderna), JavaScript (ES6+ Assíncrono / Async-Await)[cite: 1]
+- **Integração:** REST API / JSON[cite: 1]
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
+## 📦 Como Testar e Rodar o Projeto (Sem Downloads Locais)
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Se você quer validar, debugar ou testar o comportamento das APIs e do ecossistema **sem precisar clonar o repositório ou configurar o ambiente PHP/MySQL na sua máquina local**, você pode utilizar ferramentas de ambiente virtual e testes de requisições baseadas em nuvem[cite: 1].
 
-## Contributing
+Siga o passo a passo abaixo utilizando o **StackBlitz** (para o Frontend) e o **ReqBin** (para simular a API)[cite: 1]:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### Passo 1: Simulando e Testando os Endpoints (Backend)
+Como a API responde estruturando dados em formato JSON, você pode simular o comportamento do banco de dados e dos endpoints usando um mock online rápido ou testar requisições públicas[cite: 1].
 
-## Code of Conduct
+Para validar como o sistema processa a listagem de dados, abra o seu terminal ou uma ferramenta como **ReqBin** (ou Postman Web) e simule a requisição HTTP[cite: 1]:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+* **Listar Pedidos da Cafeteria:**[cite: 1]
+```http
+  GET http://localhost/cafeteria-api/pedidos
